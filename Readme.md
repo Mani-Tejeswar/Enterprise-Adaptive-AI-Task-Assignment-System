@@ -1,63 +1,61 @@
-🧠 AI Task Management System (Team-Aware & Company-Adaptive)
+🚀 Enterprise-Adaptive AI Task Assignment System
 📌 Overview
 
-The AI Task Management System is an end-to-end intelligent system that analyzes task descriptions using NLP and Machine Learning, predicts task category, priority, and risk of delay, and assigns an appropriate team and team members based on company-provided employee data.
+The Enterprise-Adaptive AI Task Assignment System is an intelligent system that analyzes task descriptions using NLP and Machine Learning, predicts task category, priority, and risk of delay, and dynamically assigns an appropriate team and team members based on company-provided employee data.
 
-The system is company-agnostic: it adapts dynamically to any organization by consuming its employee dataset (teams, skills, experience, availability) without hard-coding users.
+The system is company-agnostic and adapts to different organizations without code changes by consuming external employee datasets.
 
-🎯 Key Features
+🎯 Key Capabilities
 
-Natural language task analysis (NLP + ML)
+Natural language task analysis
 
 Task category classification
 
 Task priority prediction
 
-Deadline risk prediction
+Deadline risk estimation
 
 Team-based task assignment
 
-Skill, availability, and experience-aware assignment
+Skill, availability, and experience-aware allocation
 
-Optional LLM (Gemini) explanations
+Simple browser-based interface
 
-Simple web interface (no API knowledge required)
-
-🏗️ System Architecture
-User Task Input
-      ↓
+🏗️ High-Level Architecture
+Task Input (Text)
+        ↓
 NLP + ML Models
 (Category • Priority • Risk)
-      ↓
+        ↓
 Company Employee Data
 (Teams • Skills • Availability)
-      ↓
+        ↓
 Team Selection
-      ↓
+        ↓
 Team Member Assignment
 
 📁 Project Structure
-AI-Powered-Task-Management-System/
+Enterprise-Adaptive-AI-Task-Assignment-System/
 │
 ├── data/
-│   ├── ai_task_management_dataset_3000.csv   # Training dataset
-│   └── employees.csv                         # Company employee data
+│   ├── ai_task_management_dataset_3000.csv
+│   └── employees.csv
 │
-├── saved_models/                             # Trained models
+├── saved_models/
 │
-├── eda.py                                   # Exploratory Data Analysis
-├── train_models.py                          # Model training & selection
-├── model_utils.py                           # Save/load models
-├── app.py                                   # Web app + assignment logic
-├── generate_employees.py                    # Employee data generator
+├── eda.py
+├── train_models.py
+├── model_utils.py
+├── generate_employees.py
+├── app.py
 └── README.md
 
-📊 Dataset Description
-Task Dataset (ai_task_management_dataset_3000.csv)
+📊 Datasets
+🔹 Task Dataset (Training Only)
 
-Used only for training ML models.
+Used exclusively for training ML models.
 
-Key columns:
+Key fields:
 
 task_description
 
@@ -71,13 +69,11 @@ days_to_deadline
 
 missed_deadline
 
-urgency_score
+🔹 Employee Dataset (Company Input)
 
-Employee Dataset (employees.csv)
+Provided by the organization at runtime.
 
-Provided by the company at runtime.
-
-Key columns:
+Key fields:
 
 employee_id
 
@@ -91,97 +87,62 @@ experience
 
 availability
 
-🤖 Machine Learning Models
-Problem	Model Type
-Task Category	TF-IDF + RandomForest / XGBoost
-Task Priority	Text + workload features
-Deadline Risk	RandomForest / XGBoost (ROC-AUC based selection)
+🤖 Machine Learning Components
+Component	Description
+Category Prediction	TF-IDF + ML classifier
+Priority Prediction	Text + workload features
+Risk Prediction	Supervised classification model
 
-Multiple models are trained and compared; the best performing model is selected automatically.
+Multiple models are trained and compared, with the best-performing model selected.
 
 👥 Team-Based Assignment Logic
 
-Task assignment is rule-based and explainable, not ML-based:
+Selects teams that satisfy the required team size
 
-Identify teams that can satisfy the requested team size
+Scores teams based on skill relevance, availability, and experience
 
-Score teams based on:
+Assigns the top N team members from the selected team
 
-Skill density for task category
+This approach mirrors real-world task allocation in engineering teams.
 
-Availability
+🖥️ User Interface
 
-Experience level
+A simple web interface allows users to:
 
-Select the best team
+Enter task description
 
-Assign top N team members
+Specify workload and deadline
 
-This mirrors how real project managers allocate work.
+Define required team size
 
-🖥️ Web Interface
+View predictions and assigned team members
 
-The system includes a simple browser-based UI:
+No API or REST knowledge is required.
 
-Inputs:
+🧠 LLM Usage (Optional)
 
-Task description
-
-Current workload
-
-Days left to deadline
-
-Required team size
-
-Outputs:
-
-Predicted category
-
-Predicted priority
-
-Risk of delay
-
-Assigned team
-
-Assigned team members
-
-No REST or API knowledge is required to use the system.
-
-🧠 Optional LLM Integration (Gemini)
-
-Gemini can be enabled to explain why a team was selected
-
-Completely optional
-
-Safe fallback if API key is not provided
-
-USE_GEMINI = True
+An LLM (Gemini) is optionally used to generate a short explanation of the team assignment; if unavailable, the system automatically falls back to manual rule-based logic.
 
 🚀 How to Run
-1️⃣ Install dependencies
 pip install -r requirements.txt
-
-2️⃣ Generate employee data
 python generate_employees.py
-
-3️⃣ Train models
 python train_models.py
-
-4️⃣ Run application
 python app.py
 
-5️⃣ Open browser
+
+Open in browser:
+
 http://127.0.0.1:5000/
 
-💬 Example Output
+📌 Example Output
 Category: Bug
 Priority: High
-Risk of Delay: 0.72
+Risk of Delay: 0.68
 
 Assigned Team: Backend
 Team Members:
-Employee_3
-Employee_7
+Employee_4
+Employee_9
 Employee_12
 
 🧪 Technologies Used
@@ -196,32 +157,10 @@ XGBoost
 
 Flask
 
-TF-IDF (NLP)
+NLP (TF-IDF)
 
 Gemini API (optional)
 
-🧠 Design Decisions
-
-Training data and employee data are strictly separated
-
-Assignment logic is data-driven, not hard-coded
-
-Models are modular and replaceable
-
-System is designed to scale across companies
-
-📌 Future Improvements
-
-Skill embeddings for semantic matching
-
-Team workload tracking over time
-
-Role-based access control
-
-Dashboard visualization
-
-Real-time updates
-
 🏁 Conclusion
 
-This project demonstrates how AI, ML, and simple decision logic can be combined to build a realistic, enterprise-ready task management system that adapts to different organizations without code changes.
+This project demonstrates how AI-driven task analysis combined with company-aware team allocation can support scalable, realistic task assignment in enterprise environments.
