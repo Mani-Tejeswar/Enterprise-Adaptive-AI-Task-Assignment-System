@@ -1,0 +1,49 @@
+employee_id,name,team,skills,experience,availability
+E001,Employee_1,Backend,Bug|Feature|Performance|Security,Senior,High
+E002,Employee_2,Backend,Bug|Feature|Performance|Security,Senior,Medium
+E003,Employee_3,Backend,Bug|Feature|Performance|Security,Senior,Medium
+E004,Employee_4,Backend,Bug|Feature|Performance|Security,Senior,Low
+E005,Employee_5,Backend,Bug|Feature|Performance|Security,Senior,High
+E006,Employee_6,Backend,Bug|Feature|Performance|Security,Senior,Medium
+E007,Employee_7,Backend,Bug|Feature|Performance|Security,Junior,Low
+E008,Employee_8,Backend,Bug|Feature|Performance|Security,Senior,High
+E009,Employee_9,Frontend,Design|UI/UX Design|Accessibility,Junior,High
+E010,Employee_10,Frontend,Design|UI/UX Design|Accessibility,Junior,Medium
+E011,Employee_11,Frontend,Design|UI/UX Design|Accessibility,Mid,Medium
+E012,Employee_12,Frontend,Design|UI/UX Design|Accessibility,Junior,Low
+E013,Employee_13,Frontend,Design|UI/UX Design|Accessibility,Senior,High
+E014,Employee_14,Frontend,Design|UI/UX Design|Accessibility,Mid,Medium
+E015,Employee_15,Frontend,Design|UI/UX Design|Accessibility,Mid,Low
+E016,Employee_16,Frontend,Design|UI/UX Design|Accessibility,Mid,Low
+E017,Employee_17,DevOps,DevOps|Monitoring|Cloud,Mid,Medium
+E018,Employee_18,DevOps,DevOps|Monitoring|Cloud,Junior,Medium
+E019,Employee_19,DevOps,DevOps|Monitoring|Cloud,Senior,Low
+E020,Employee_20,DevOps,DevOps|Monitoring|Cloud,Senior,Low
+E021,Employee_21,DevOps,DevOps|Monitoring|Cloud,Mid,Low
+E022,Employee_22,DevOps,DevOps|Monitoring|Cloud,Junior,Medium
+E023,Employee_23,DevOps,DevOps|Monitoring|Cloud,Mid,Low
+E024,Employee_24,DevOps,DevOps|Monitoring|Cloud,Senior,Low
+E025,Employee_25,QA,Testing|Automation,Junior,Medium
+E026,Employee_26,QA,Testing|Automation,Junior,Low
+E027,Employee_27,QA,Testing|Automation,Senior,Low
+E028,Employee_28,QA,Testing|Automation,Mid,Medium
+E029,Employee_29,QA,Testing|Automation,Junior,Medium
+E030,Employee_30,QA,Testing|Automation,Senior,Medium
+E031,Employee_31,QA,Testing|Automation,Junior,Medium
+E032,Employee_32,QA,Testing|Automation,Junior,Medium
+E033,Employee_33,Data,Data Analysis|Research|ML,Mid,Medium
+E034,Employee_34,Data,Data Analysis|Research|ML,Junior,High
+E035,Employee_35,Data,Data Analysis|Research|ML,Mid,Low
+E036,Employee_36,Data,Data Analysis|Research|ML,Junior,High
+E037,Employee_37,Data,Data Analysis|Research|ML,Senior,High
+E038,Employee_38,Data,Data Analysis|Research|ML,Mid,High
+E039,Employee_39,Data,Data Analysis|Research|ML,Mid,Medium
+E040,Employee_40,Data,Data Analysis|Research|ML,Mid,Low
+E041,Employee_41,Docs,Documentation|Compliance,Junior,Medium
+E042,Employee_42,Docs,Documentation|Compliance,Senior,High
+E043,Employee_43,Docs,Documentation|Compliance,Mid,High
+E044,Employee_44,Docs,Documentation|Compliance,Senior,High
+E045,Employee_45,Docs,Documentation|Compliance,Junior,Medium
+E046,Employee_46,Docs,Documentation|Compliance,Mid,Medium
+E047,Employee_47,Docs,Documentation|Compliance,Senior,High
+E048,Employee_48,Docs,Documentation|Compliance,Junior,Medium
